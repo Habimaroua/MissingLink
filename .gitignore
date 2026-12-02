@@ -1,0 +1,8 @@
+data/raw/
+data/aligned/
+data/mock/
+outputs/mock/
+outputs/real/embeddings/
+__pycache__/
+*.pyc
+.venv/
