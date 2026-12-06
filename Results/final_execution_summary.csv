@@ -1,0 +1,8 @@
+item,value
+n_train_images,11410
+n_gallery_images,5827
+n_query_images,252
+vision_models_evaluated,"['arcface', 'hog', 'lbp', 'resnet50']"
+ensemble_models_retrained,"['adaboost', 'bagging_RF', 'gradient_boosting', 'stacking_identity_oof', 'xgboost']"
+nlp_data_type,synthetic demonstration only
+faiss_backend_tested,['sklearn']

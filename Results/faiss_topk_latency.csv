@@ -1,0 +1,5 @@
+model,backend,valid_queries,latency_ms_per_query_top5
+hog,sklearn,252,4.529249466637945
+lbp,sklearn,252,4.511692366637969
+resnet50,sklearn,252,50.93199490002007
+arcface,sklearn,252,10.044339433322117

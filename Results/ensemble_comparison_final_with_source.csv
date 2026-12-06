@@ -1,0 +1,13 @@
+model,AUC,TAR@FAR_1e-2,TAR@FAR_1e-1,source,OOB_acc
+stacking_identity_oof,0.7251729444444445,0.13033333333333333,0.384,réentraîné dans ce notebook,
+gradient_boosting,0.7244527222222222,0.13733333333333334,0.37666666666666665,réentraîné dans ce notebook,
+xgboost,0.7225237222222223,0.14533333333333334,0.37066666666666664,réentraîné dans ce notebook,
+bagging_RF,0.717533,0.11466666666666667,0.371,réentraîné dans ce notebook,
+adaboost,0.7023110555555556,0.215,0.382,réentraîné dans ce notebook,
+seul:cos_hog,0.7111256666666668,0.132,0.365,tableau fourni par Étape 4,
+seul:cos_lbp,0.6017517777777778,0.0213333333333333,0.1743333333333333,tableau fourni par Étape 4,
+bagging_RF,0.6716268888888889,0.0913333333333333,0.324,tableau fourni par Étape 4,0.597
+adaboost,0.7167528888888889,0.1506666666666666,0.412,tableau fourni par Étape 4,
+gradient_boosting,0.7204496111111112,0.114,0.3643333333333333,tableau fourni par Étape 4,
+xgboost,0.7215512222222223,0.129,0.3716666666666666,tableau fourni par Étape 4,
+stacking_oof,0.7229165555555556,0.1443333333333333,0.377,tableau fourni par Étape 4,
