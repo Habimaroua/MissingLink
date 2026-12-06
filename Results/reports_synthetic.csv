@@ -1,0 +1,201 @@
+report_id,case_id,lang,text,place,lat,lon,timestamp
+syn_00_0,0,ar,طفل عمره حوالي 3 سنة يرتدي محفظة سوداء، شوهد بالقرب من Boumerdes.,Boumerdes,36.761791281972556,3.477511361612669,2026-12-05 04:17:53.933963893
+syn_00_1,0,en,"Child about 4 years old wearing a backpack black, seen near Boumerdes.",Boumerdes,36.77011116774172,3.4772641227902445,2026-12-05 05:37:09.905079899
+syn_00_2,0,en,I saw a child around 3 with a backpack black in Boumerdes.,Boumerdes,36.76847500313633,3.473164469596684,2026-12-05 05:47:40.999890238
+syn_00_3,0,fr,J'ai croisé un enfant de 5 ans avec un cartable noir à Boumerdes.,Boumerdes,36.7718901653547,3.4763818820717245,2026-12-05 04:01:18.501220759
+syn_00_4,0,en,I saw a child around 4 with a backpack blue in Boumerdes.,Boumerdes,36.768650930446384,3.4787232840120312,2026-12-05 02:48:41.175405653
+syn_01_0,1,ar,رأيت طفلا عمره 4 سنة يرتدي سترة خضراء في Boumerdes.,Boumerdes,36.766544210169386,3.4736393740921496,2026-12-03 14:10:07.451636994
+syn_01_1,1,fr,"Boumerdes : enfant de 3 ans environ, une veste vert, semblait perdu.",Boumerdes,36.769172617073224,3.474337961170845,2026-12-04 10:58:17.460731585
+syn_01_2,1,ar,رأيت طفلا عمره 2 سنة يرتدي سترة خضراء في Boumerdes.,Boumerdes,36.7678943821951,3.4797156542522876,2026-12-03 06:15:54.150159730
+syn_01_3,1,ar,Boumerdes: طفل يبلغ حوالي 3 سنة، يرتدي سترة خضراء ويبدو تائها.,Boumerdes,36.76117137672058,3.4757213151345705,2026-12-03 22:31:15.484509768
+syn_01_4,1,en,"Child about 2 years old wearing a jacket black, seen near Boumerdes.",Boumerdes,36.76353667553723,3.4808731134183657,2026-12-04 02:20:54.599399962
+syn_02_0,2,en,"Rouiba: a child of roughly 2, a backpack black, seemed lost.",Rouiba,36.737605099711004,3.279150592829342,2026-12-05 05:43:30.173597410
+syn_02_1,2,fr,J'ai croisé un enfant de 2 ans avec un cartable noir à Rouiba.,Rouiba,36.73532219085599,3.2829886429762154,2026-12-05 08:34:09.751006562
+syn_02_2,2,fr,"Enfant d'environ 3 ans, portant un cartable noir, vu près de Rouiba.",Rouiba,36.739634158764304,3.2835023615758696,2026-12-05 12:37:47.737242633
+syn_02_3,2,en,I saw a child around 2 with a backpack green in Rouiba.,Rouiba,36.737473048424,3.276216641417644,2026-12-05 14:37:39.289040579
+syn_02_4,2,ar,طفل عمره حوالي 4 سنة يرتدي محفظة سوداء، شوهد بالقرب من Rouiba.,Rouiba,36.740786124704115,3.283661540435891,2026-12-05 11:43:00.350902104
+syn_03_0,3,en,I saw a child around 3 with a sweater blue in Dar El Beida.,Dar El Beida,36.71001101268959,3.214599096906894,2026-12-06 10:11:22.044541873
+syn_03_1,3,en,"Child about 3 years old wearing a sweater blue, seen near Dar El Beida.",Dar El Beida,36.71695006227387,3.2092655292799606,2026-12-05 18:48:02.506415132
+syn_03_2,3,ar,Dar El Beida: طفل يبلغ حوالي 3 سنة، يرتدي كنزة زرقاء ويبدو تائها.,Dar El Beida,36.70709071830723,3.2147376945741835,2026-12-06 05:51:06.856134869
+syn_03_3,3,en,"Dar El Beida: a child of roughly 3, a sweater blue, seemed lost.",Dar El Beida,36.711882029163746,3.213930704845419,2026-12-06 07:34:59.225755036
+syn_03_4,3,ar,طفل عمره حوالي 4 سنة يرتدي كنزة زرقاء، شوهد بالقرب من Dar El Beida.,Dar El Beida,36.70990601002951,3.2137171025398255,2026-12-05 10:29:53.196932501
+syn_04_0,4,fr,J'ai croisé un enfant de 6 ans avec une veste rouge à Bab Ezzouar.,Bab Ezzouar,36.71329369623437,3.181440760787377,2026-12-06 02:29:14.326667714
+syn_04_1,4,fr,"Enfant d'environ 4 ans, portant une veste rouge, vu près de Bab Ezzouar.",Bab Ezzouar,36.71111677482199,3.1789376836751697,2026-12-06 18:10:42.485451637
+syn_04_2,4,fr,"Enfant d'environ 6 ans, portant une veste rouge, vu près de Bab Ezzouar.",Bab Ezzouar,36.7186576377331,3.1790418475198723,2026-12-06 07:02:44.226376981
+syn_04_3,4,en,"Bab Ezzouar: a child of roughly 4, a jacket red, seemed lost.",Bab Ezzouar,36.71533857095928,3.1805516128037605,2026-12-05 14:46:40.925552490
+syn_04_4,4,en,"Bab Ezzouar: a child of roughly 5, a jacket red, seemed lost.",Bab Ezzouar,36.712857384988695,3.176301268221182,2026-12-06 14:12:02.316057959
+syn_05_0,5,ar,Bab Ezzouar: طفل يبلغ حوالي 3 سنة، يرتدي كنزة زرقاء ويبدو تائها.,Bab Ezzouar,36.71500281760584,3.178260224934332,2026-12-05 15:20:48.667280432
+syn_05_1,5,fr,J'ai croisé un enfant de 4 ans avec un pull bleu à Bab Ezzouar.,Bab Ezzouar,36.7137144532831,3.186353956814945,2026-12-06 01:25:01.200509823
+syn_05_2,5,fr,"Bab Ezzouar : enfant de 4 ans environ, un pull bleu, semblait perdu.",Bab Ezzouar,36.71683694989546,3.1803808492182823,2026-12-05 19:55:33.173158629
+syn_05_3,5,en,I saw a child around 5 with a sweater blue in Bab Ezzouar.,Bab Ezzouar,36.71769035167089,3.1893163650256415,2026-12-06 22:04:06.706817856
+syn_05_4,5,ar,طفل عمره حوالي 4 سنة يرتدي كنزة زرقاء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.722224006966826,3.1838775300054554,2026-12-06 13:49:11.299706541
+syn_06_0,6,ar,طفل عمره حوالي 8 سنة يرتدي سترة خضراء، شوهد بالقرب من Reghaia.,Reghaia,36.73252736320302,3.348603711728925,2026-12-07 08:55:12.202307387
+syn_06_1,6,ar,رأيت طفلا عمره 7 سنة يرتدي سترة حمراء في Reghaia.,Reghaia,36.73357181727182,3.3384210919241766,2026-12-07 06:59:11.667036056
+syn_06_2,6,fr,"Reghaia : enfant de 7 ans environ, une veste vert, semblait perdu.",Reghaia,36.7393502981952,3.347629927445255,2026-12-06 07:44:44.159425133
+syn_06_3,6,fr,"Reghaia : enfant de 6 ans environ, une veste vert, semblait perdu.",Reghaia,36.73780512639228,3.3386270789188286,2026-12-06 23:55:12.712555028
+syn_06_4,6,en,"Child about 6 years old wearing a jacket green, seen near Reghaia.",Reghaia,36.73269442912904,3.3421225259703777,2026-12-06 07:27:18.492953084
+syn_07_0,7,ar,طفل عمره حوالي 11 سنة يرتدي قميص خضراء، شوهد بالقرب من Reghaia.,Reghaia,36.74334959242977,3.3413819772830005,2026-12-05 03:17:35.172438838
+syn_07_1,7,en,I saw a child around 10 with a t-shirt black in Reghaia.,Reghaia,36.73366244771107,3.3423619591265115,2026-12-04 09:05:17.215783392
+syn_07_2,7,en,"Child about 11 years old wearing a t-shirt green, seen near Reghaia.",Reghaia,36.734587026597765,3.3408504665538032,2026-12-04 10:49:32.655561565
+syn_07_3,7,en,I saw a child around 10 with a t-shirt green in Reghaia.,Reghaia,36.735083664649025,3.339383414239729,2026-12-04 02:22:30.240158849
+syn_07_4,7,en,I saw a child around 12 with a t-shirt green in Reghaia.,Reghaia,36.74684416784237,3.339882242290536,2026-12-04 07:28:14.252025570
+syn_08_0,8,ar,Reghaia: طفل يبلغ حوالي 13 سنة، يرتدي محفظة زرقاء ويبدو تائها.,Reghaia,36.7328503096749,3.3376128576861817,2026-12-06 18:23:47.311739738
+syn_08_1,8,fr,"Enfant d'environ 13 ans, portant un cartable vert, vu près de Reghaia.",Reghaia,36.73936622220376,3.3489147905776226,2026-12-06 00:10:19.373740560
+syn_08_2,8,en,"Reghaia: a child of roughly 13, a backpack green, seemed lost.",Reghaia,36.73649537571508,3.341464708141936,2026-12-05 17:09:27.512251030
+syn_08_3,8,fr,"Enfant d'environ 12 ans, portant un cartable noir, vu près de Reghaia.",Reghaia,36.73577869112472,3.3438861540901805,2026-12-06 13:30:20.602673216
+syn_08_4,8,fr,"Reghaia : enfant de 12 ans environ, un cartable bleu, semblait perdu.",Reghaia,36.73821262139031,3.3420003375723657,2026-12-06 19:38:26.658836157
+syn_09_0,9,fr,J'ai croisé un enfant de 9 ans avec un pull bleu à Bab Ezzouar.,Bab Ezzouar,36.71854338621022,3.179947771161221,2026-12-07 18:27:00.392344360
+syn_09_1,9,ar,طفل عمره حوالي 10 سنة يرتدي كنزة سوداء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.71805099690059,3.1849205736135664,2026-12-07 08:34:05.063148751
+syn_09_2,9,ar,Bab Ezzouar: طفل يبلغ حوالي 8 سنة، يرتدي كنزة زرقاء ويبدو تائها.,Bab Ezzouar,36.7151139007702,3.1840548688174257,2026-12-08 04:07:45.832569022
+syn_09_3,9,ar,Bab Ezzouar: طفل يبلغ حوالي 8 سنة، يرتدي كنزة زرقاء ويبدو تائها.,Bab Ezzouar,36.71599209048717,3.18361025004841,2026-12-08 11:52:21.349878283
+syn_09_4,9,ar,رأيت طفلا عمره 10 سنة يرتدي كنزة زرقاء في Bab Ezzouar.,Bab Ezzouar,36.718183975958745,3.181512341674715,2026-12-07 22:12:12.894713477
+syn_10_0,10,en,I saw a child around 11 with a sweater blue in Rouiba.,Rouiba,36.73875470261668,3.276788405957184,2026-12-03 01:41:15.191104438
+syn_10_1,10,fr,"Rouiba : enfant de 11 ans environ, un pull bleu, semblait perdu.",Rouiba,36.74592924642164,3.285709647555911,2026-12-03 10:16:32.348761968
+syn_10_2,10,ar,Rouiba: طفل يبلغ حوالي 9 سنة، يرتدي كنزة زرقاء ويبدو تائها.,Rouiba,36.73781371618586,3.281266183263437,2026-12-03 01:22:24.967598047
+syn_10_3,10,ar,طفل عمره حوالي 9 سنة يرتدي كنزة زرقاء، شوهد بالقرب من Rouiba.,Rouiba,36.74212940136967,3.2802373957699795,2026-12-03 13:07:03.614374232
+syn_10_4,10,en,"Child about 10 years old wearing a sweater blue, seen near Rouiba.",Rouiba,36.73271183897739,3.2807321873084074,2026-12-04 01:31:10.879869816
+syn_11_0,11,en,"Boumerdes: a child of roughly 5, a sweater green, seemed lost.",Boumerdes,36.76713112837151,3.4721337594024755,2026-12-05 06:25:18.376004346
+syn_11_1,11,ar,طفل عمره حوالي 3 سنة يرتدي كنزة خضراء، شوهد بالقرب من Boumerdes.,Boumerdes,36.77162124814443,3.4794350458888976,2026-12-05 19:46:31.675826367
+syn_11_2,11,ar,رأيت طفلا عمره 5 سنة يرتدي كنزة خضراء في Boumerdes.,Boumerdes,36.77346483872661,3.468747046892781,2026-12-06 12:31:28.216145437
+syn_11_3,11,ar,طفل عمره حوالي 5 سنة يرتدي كنزة خضراء، شوهد بالقرب من Boumerdes.,Boumerdes,36.768473426450804,3.4803863359433733,2026-12-06 06:52:32.055531982
+syn_11_4,11,fr,"Boumerdes : enfant de 4 ans environ, un pull vert, semblait perdu.",Boumerdes,36.76793151208055,3.4779376035707945,2026-12-05 12:44:21.328341958
+syn_12_0,12,fr,"Bab Ezzouar : enfant de 12 ans environ, une veste rouge, semblait perdu.",Bab Ezzouar,36.71649996387872,3.188925822190636,2026-12-03 23:54:27.901256775
+syn_12_1,12,en,I saw a child around 13 with a jacket black in Bab Ezzouar.,Bab Ezzouar,36.72037754076194,3.1830457042222426,2026-12-04 15:31:07.448222192
+syn_12_2,12,fr,"Bab Ezzouar : enfant de 12 ans environ, une veste noir, semblait perdu.",Bab Ezzouar,36.726310612401385,3.1821793532445355,2026-12-03 08:23:21.049512230
+syn_12_3,12,fr,"Enfant d'environ 13 ans, portant une veste noir, vu près de Bab Ezzouar.",Bab Ezzouar,36.71743152177737,3.188238202739442,2026-12-04 09:42:51.776651043
+syn_12_4,12,en,"Child about 11 years old wearing a jacket black, seen near Bab Ezzouar.",Bab Ezzouar,36.71875854642407,3.1850967513712507,2026-12-04 08:07:35.706991924
+syn_13_0,13,fr,"Boumerdes : enfant de 9 ans environ, un t-shirt rouge, semblait perdu.",Boumerdes,36.76980781450489,3.4775529657282345,2026-12-08 02:15:21.118217143
+syn_13_1,13,ar,Boumerdes: طفل يبلغ حوالي 7 سنة، يرتدي قميص حمراء ويبدو تائها.,Boumerdes,36.76418130694852,3.476281554344674,2026-12-09 02:57:49.125113711
+syn_13_2,13,ar,طفل عمره حوالي 7 سنة يرتدي قميص حمراء، شوهد بالقرب من Boumerdes.,Boumerdes,36.765936644832344,3.476529831330687,2026-12-08 00:51:34.866045066
+syn_13_3,13,en,"Boumerdes: a child of roughly 9, a t-shirt red, seemed lost.",Boumerdes,36.76107125841023,3.4676655355206067,2026-12-08 01:03:37.259443862
+syn_13_4,13,ar,Boumerdes: طفل يبلغ حوالي 7 سنة، يرتدي قميص حمراء ويبدو تائها.,Boumerdes,36.771356869986846,3.482310744529071,2026-12-08 00:26:43.608421299
+syn_14_0,14,ar,رأيت طفلا عمره 12 سنة يرتدي سترة حمراء في Reghaia.,Reghaia,36.73465040710469,3.3396223985912052,2026-12-02 22:26:46.893514796
+syn_14_1,14,en,"Child about 11 years old wearing a jacket red, seen near Reghaia.",Reghaia,36.744883079324666,3.336471273938492,2026-12-01 21:57:43.240822871
+syn_14_2,14,ar,طفل عمره حوالي 11 سنة يرتدي سترة حمراء، شوهد بالقرب من Reghaia.,Reghaia,36.73747565339725,3.33467637669661,2026-12-02 02:13:57.368896356
+syn_14_3,14,en,I saw a child around 13 with a jacket red in Reghaia.,Reghaia,36.73538286689325,3.3437115617627797,2026-12-02 18:54:38.521137167
+syn_14_4,14,ar,طفل عمره حوالي 13 سنة يرتدي سترة سوداء، شوهد بالقرب من Reghaia.,Reghaia,36.73662885539654,3.3360925687326173,2026-12-02 21:11:30.962418742
+syn_15_0,15,fr,"Alger Centre : enfant de 6 ans environ, un t-shirt bleu, semblait perdu.",Alger Centre,36.7618040502405,3.0673079221162154,2026-12-02 06:49:38.661439510
+syn_15_1,15,ar,طفل عمره حوالي 6 سنة يرتدي قميص زرقاء، شوهد بالقرب من Alger Centre.,Alger Centre,36.75533228149047,3.058896548608185,2026-12-02 16:49:30.692197489
+syn_15_2,15,en,"Alger Centre: a child of roughly 5, a t-shirt blue, seemed lost.",Alger Centre,36.745708066256036,3.054530463548042,2026-12-02 03:17:53.354522346
+syn_15_3,15,fr,J'ai croisé un enfant de 5 ans avec un t-shirt bleu à Alger Centre.,Alger Centre,36.75015163553463,3.060390833809804,2026-12-03 03:16:19.482671904
+syn_15_4,15,fr,J'ai croisé un enfant de 6 ans avec un t-shirt bleu à Alger Centre.,Alger Centre,36.7564766844679,3.057642966064464,2026-12-02 21:46:09.112114518
+syn_16_0,16,en,"Rouiba: a child of roughly 6, a jacket black, seemed lost.",Rouiba,36.73936608071269,3.2833231083813192,2026-12-05 10:07:50.827103729
+syn_16_1,16,ar,رأيت طفلا عمره 4 سنة يرتدي سترة سوداء في Rouiba.,Rouiba,36.73559385124325,3.283662340945254,2026-12-05 22:18:42.320150714
+syn_16_2,16,fr,"Enfant d'environ 5 ans, portant une veste rouge, vu près de Rouiba.",Rouiba,36.73776530777781,3.284742188501861,2026-12-05 18:44:12.956647571
+syn_16_3,16,en,"Rouiba: a child of roughly 6, a jacket blue, seemed lost.",Rouiba,36.744455448919254,3.284580739927887,2026-12-05 13:37:48.916869682
+syn_16_4,16,ar,رأيت طفلا عمره 5 سنة يرتدي سترة سوداء في Rouiba.,Rouiba,36.74868166004899,3.2827395370858548,2026-12-05 03:11:40.611685731
+syn_17_0,17,ar,رأيت طفلا عمره 14 سنة يرتدي محفظة سوداء في Reghaia.,Reghaia,36.74116322448676,3.343378580904944,2026-12-06 03:53:42.169031875
+syn_17_1,17,fr,"Reghaia : enfant de 15 ans environ, un cartable bleu, semblait perdu.",Reghaia,36.7341194019214,3.338449217377142,2026-12-07 09:39:05.687696684
+syn_17_2,17,ar,رأيت طفلا عمره 15 سنة يرتدي محفظة سوداء في Reghaia.,Reghaia,36.74382018230508,3.342525943267222,2026-12-06 13:36:57.761941008
+syn_17_3,17,en,"Reghaia: a child of roughly 13, a backpack black, seemed lost.",Reghaia,36.7342355116163,3.340205743167887,2026-12-05 23:36:26.521931066
+syn_17_4,17,en,"Child about 13 years old wearing a backpack black, seen near Reghaia.",Reghaia,36.74259125064293,3.3324229587803984,2026-12-06 01:01:41.347358571
+syn_18_0,18,ar,رأيت طفلا عمره 8 سنة يرتدي سترة حمراء في Alger Centre.,Alger Centre,36.753363260514476,3.05981355296248,2026-12-07 10:11:52.446687266
+syn_18_1,18,ar,Alger Centre: طفل يبلغ حوالي 8 سنة، يرتدي سترة حمراء ويبدو تائها.,Alger Centre,36.75554015175062,3.0612261337710054,2026-12-08 00:40:14.135593935
+syn_18_2,18,ar,Alger Centre: طفل يبلغ حوالي 8 سنة، يرتدي سترة حمراء ويبدو تائها.,Alger Centre,36.75098588967857,3.0548709493176887,2026-12-07 09:15:40.567108661
+syn_18_3,18,ar,Alger Centre: طفل يبلغ حوالي 8 سنة، يرتدي سترة حمراء ويبدو تائها.,Alger Centre,36.75044481074708,3.058717278473392,2026-12-08 06:01:26.962362697
+syn_18_4,18,en,"Child about 8 years old wearing a jacket black, seen near Alger Centre.",Alger Centre,36.7569576506892,3.058361406770312,2026-12-08 06:23:18.875422121
+syn_19_0,19,en,"Child about 10 years old wearing a jacket blue, seen near Bab Ezzouar.",Bab Ezzouar,36.71775937357135,3.177180710058969,2026-12-02 21:19:58.359171682
+syn_19_1,19,ar,Bab Ezzouar: طفل يبلغ حوالي 12 سنة، يرتدي سترة زرقاء ويبدو تائها.,Bab Ezzouar,36.71845381735135,3.1733603121368,2026-12-03 09:40:32.174571999
+syn_19_2,19,en,"Bab Ezzouar: a child of roughly 10, a jacket blue, seemed lost.",Bab Ezzouar,36.72498918612299,3.1782935411222826,2026-12-02 18:54:42.252792501
+syn_19_3,19,fr,J'ai croisé un enfant de 12 ans avec une veste bleu à Bab Ezzouar.,Bab Ezzouar,36.71211050274984,3.1839961444892277,2026-12-03 01:24:54.453267953
+syn_19_4,19,ar,Bab Ezzouar: طفل يبلغ حوالي 10 سنة، يرتدي سترة زرقاء ويبدو تائها.,Bab Ezzouar,36.71187572317262,3.1813055735741567,2026-12-02 16:37:45.086539471
+syn_20_0,20,fr,"Alger Centre : enfant de 3 ans environ, un cartable vert, semblait perdu.",Alger Centre,36.75909778886776,3.0564896498542526,2026-12-05 10:52:26.948393349
+syn_20_1,20,ar,رأيت طفلا عمره 5 سنة يرتدي محفظة خضراء في Alger Centre.,Alger Centre,36.75579239745574,3.052257610730461,2026-12-04 07:45:11.322011875
+syn_20_2,20,en,"Child about 5 years old wearing a backpack green, seen near Alger Centre.",Alger Centre,36.75578528859017,3.055773604382771,2026-12-05 08:37:10.318314555
+syn_20_3,20,ar,رأيت طفلا عمره 3 سنة يرتدي محفظة خضراء في Alger Centre.,Alger Centre,36.751544092794425,3.0648047153960842,2026-12-05 12:53:33.039479377
+syn_20_4,20,en,"Child about 3 years old wearing a backpack green, seen near Alger Centre.",Alger Centre,36.7558845451736,3.0568661906113412,2026-12-05 14:14:34.280627327
+syn_21_0,21,en,"Bab Ezzouar: a child of roughly 12, a t-shirt black, seemed lost.",Bab Ezzouar,36.7153789229382,3.175252647837519,2026-12-03 05:17:23.432780119
+syn_21_1,21,ar,رأيت طفلا عمره 12 سنة يرتدي قميص سوداء في Bab Ezzouar.,Bab Ezzouar,36.71254644783231,3.1853182445699058,2026-12-03 03:18:33.731235517
+syn_21_2,21,en,"Bab Ezzouar: a child of roughly 11, a t-shirt black, seemed lost.",Bab Ezzouar,36.71768784132975,3.1816506993517257,2026-12-02 19:55:32.037632639
+syn_21_3,21,ar,طفل عمره حوالي 12 سنة يرتدي قميص سوداء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.71191687164874,3.176077313577971,2026-12-03 05:07:31.034442664
+syn_21_4,21,en,"Bab Ezzouar: a child of roughly 11, a t-shirt black, seemed lost.",Bab Ezzouar,36.72367155044448,3.178585037208872,2026-12-02 22:16:16.483284466
+syn_22_0,22,ar,رأيت طفلا عمره 4 سنة يرتدي قميص حمراء في Bab Ezzouar.,Bab Ezzouar,36.71023214940332,3.18292974869409,2026-12-04 23:28:15.020148065
+syn_22_1,22,en,I saw a child around 5 with a t-shirt red in Bab Ezzouar.,Bab Ezzouar,36.710177391135936,3.1765373666427172,2026-12-05 12:43:34.799949214
+syn_22_2,22,fr,J'ai croisé un enfant de 3 ans avec un t-shirt rouge à Bab Ezzouar.,Bab Ezzouar,36.718089479021096,3.180144500703854,2026-12-04 12:41:21.819186815
+syn_22_3,22,en,"Child about 3 years old wearing a t-shirt red, seen near Bab Ezzouar.",Bab Ezzouar,36.72653040913074,3.1846807543948996,2026-12-05 08:30:39.885498322
+syn_22_4,22,en,"Bab Ezzouar: a child of roughly 5, a t-shirt red, seemed lost.",Bab Ezzouar,36.72200690003426,3.1809147083254508,2026-12-05 09:19:37.142228077
+syn_23_0,23,en,"Child about 7 years old wearing a t-shirt green, seen near Bab Ezzouar.",Bab Ezzouar,36.7151646380274,3.1813009050888277,2026-12-07 06:27:30.075533294
+syn_23_1,23,fr,"Enfant d'environ 7 ans, portant un t-shirt vert, vu près de Bab Ezzouar.",Bab Ezzouar,36.707992890837524,3.1796931798123325,2026-12-06 13:28:43.850492308
+syn_23_2,23,fr,"Bab Ezzouar : enfant de 8 ans environ, un t-shirt rouge, semblait perdu.",Bab Ezzouar,36.716195581381925,3.1874518635666407,2026-12-06 13:50:04.478541705
+syn_23_3,23,ar,طفل عمره حوالي 9 سنة يرتدي قميص خضراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.71309616473554,3.179357700464314,2026-12-06 22:52:28.475314359
+syn_23_4,23,fr,"Enfant d'environ 8 ans, portant un t-shirt vert, vu près de Bab Ezzouar.",Bab Ezzouar,36.716945412832814,3.185806654592358,2026-12-07 19:03:34.287460817
+syn_24_0,24,en,I saw a child around 4 with a sweater red in Rouiba.,Rouiba,36.73759619047112,3.276910878873411,2026-12-03 07:22:21.171226616
+syn_24_1,24,fr,"Enfant d'environ 5 ans, portant un pull rouge, vu près de Rouiba.",Rouiba,36.73530845423242,3.2868447154668816,2026-12-03 09:54:23.352170310
+syn_24_2,24,en,I saw a child around 3 with a sweater red in Rouiba.,Rouiba,36.734521856498915,3.282791254866891,2026-12-03 03:24:58.839897848
+syn_24_3,24,en,"Child about 5 years old wearing a sweater red, seen near Rouiba.",Rouiba,36.739632476339615,3.28411106955634,2026-12-02 23:07:34.343272053
+syn_24_4,24,fr,"Enfant d'environ 4 ans, portant un pull rouge, vu près de Rouiba.",Rouiba,36.743750900373044,3.276917507921947,2026-12-04 04:34:46.819168435
+syn_25_0,25,en,"Bab Ezzouar: a child of roughly 6, a jacket black, seemed lost.",Bab Ezzouar,36.71342747751366,3.1830458051666826,2026-12-08 08:04:35.661044987
+syn_25_1,25,en,I saw a child around 6 with a jacket red in Bab Ezzouar.,Bab Ezzouar,36.72154419473422,3.1793165984087635,2026-12-07 10:27:44.525670568
+syn_25_2,25,ar,طفل عمره حوالي 5 سنة يرتدي سترة حمراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.72199866106818,3.185541484571445,2026-12-07 10:26:05.578213517
+syn_25_3,25,ar,Bab Ezzouar: طفل يبلغ حوالي 5 سنة، يرتدي سترة حمراء ويبدو تائها.,Bab Ezzouar,36.71733448430964,3.1807752321646032,2026-12-08 01:06:23.758382272
+syn_25_4,25,ar,Bab Ezzouar: طفل يبلغ حوالي 6 سنة، يرتدي سترة حمراء ويبدو تائها.,Bab Ezzouar,36.718020853667426,3.1884025004838104,2026-12-07 03:32:13.013890362
+syn_26_0,26,fr,"Enfant d'environ 5 ans, portant un cartable rouge, vu près de Dar El Beida.",Dar El Beida,36.713795211552736,3.212681081744573,2026-12-07 07:45:03.761818193
+syn_26_1,26,ar,رأيت طفلا عمره 5 سنة يرتدي محفظة حمراء في Dar El Beida.,Dar El Beida,36.7149951492392,3.2131768495124167,2026-12-06 15:18:11.573539234
+syn_26_2,26,fr,J'ai croisé un enfant de 7 ans avec un cartable rouge à Dar El Beida.,Dar El Beida,36.708998737844304,3.2150448872581903,2026-12-06 19:53:25.287647181
+syn_26_3,26,fr,"Enfant d'environ 5 ans, portant un cartable rouge, vu près de Dar El Beida.",Dar El Beida,36.7179828055436,3.2172368949555854,2026-12-07 03:27:35.949328332
+syn_26_4,26,ar,طفل عمره حوالي 5 سنة يرتدي محفظة حمراء، شوهد بالقرب من Dar El Beida.,Dar El Beida,36.715378419619,3.2145171201374607,2026-12-06 22:07:39.744659120
+syn_27_0,27,ar,Bab Ezzouar: طفل يبلغ حوالي 10 سنة، يرتدي محفظة سوداء ويبدو تائها.,Bab Ezzouar,36.71619166701844,3.1806884235676893,2026-12-07 01:43:41.816689160
+syn_27_1,27,en,"Bab Ezzouar: a child of roughly 8, a backpack black, seemed lost.",Bab Ezzouar,36.71824581133721,3.181392029679483,2026-12-07 07:34:22.575127914
+syn_27_2,27,en,"Child about 8 years old wearing a backpack black, seen near Bab Ezzouar.",Bab Ezzouar,36.72275110775966,3.1783516819490627,2026-12-06 23:54:46.195107457
+syn_27_3,27,fr,J'ai croisé un enfant de 10 ans avec un cartable noir à Bab Ezzouar.,Bab Ezzouar,36.71712366911213,3.182529556578299,2026-12-07 09:42:06.446803357
+syn_27_4,27,en,"Bab Ezzouar: a child of roughly 10, a backpack black, seemed lost.",Bab Ezzouar,36.712488876940434,3.18148077395284,2026-12-07 14:09:38.201096005
+syn_28_0,28,fr,"Enfant d'environ 9 ans, portant un cartable vert, vu près de Rouiba.",Rouiba,36.74662024085625,3.2811423059079385,2026-12-02 17:53:42.904366330
+syn_28_1,28,fr,J'ai croisé un enfant de 9 ans avec un cartable vert à Rouiba.,Rouiba,36.74046189789057,3.2937154147174703,2026-12-02 12:54:56.222837747
+syn_28_2,28,en,I saw a child around 9 with a backpack green in Rouiba.,Rouiba,36.737040999268395,3.2846344054395686,2026-12-02 05:34:45.895381637
+syn_28_3,28,ar,Rouiba: طفل يبلغ حوالي 8 سنة، يرتدي محفظة خضراء ويبدو تائها.,Rouiba,36.74034633250642,3.2826998635897446,2026-12-02 04:13:16.316945473
+syn_28_4,28,fr,"Rouiba : enfant de 8 ans environ, un cartable vert, semblait perdu.",Rouiba,36.73876635502456,3.281335924013258,2026-12-02 02:00:43.491050544
+syn_29_0,29,en,I saw a child around 4 with a jacket red in Alger Centre.,Alger Centre,36.75511545713859,3.054968428201506,2026-12-03 17:32:09.472253574
+syn_29_1,29,fr,"Alger Centre : enfant de 4 ans environ, une veste rouge, semblait perdu.",Alger Centre,36.74616563423841,3.058950722828283,2026-12-02 17:36:42.703864860
+syn_29_2,29,fr,"Alger Centre : enfant de 5 ans environ, une veste rouge, semblait perdu.",Alger Centre,36.75779059843939,3.05455558039633,2026-12-03 17:18:28.687606730
+syn_29_3,29,ar,طفل عمره حوالي 5 سنة يرتدي سترة زرقاء، شوهد بالقرب من Alger Centre.,Alger Centre,36.75227464224704,3.0489932006233618,2026-12-03 13:26:55.285731157
+syn_29_4,29,fr,J'ai croisé un enfant de 4 ans avec une veste rouge à Alger Centre.,Alger Centre,36.75236644549098,3.059154324491924,2026-12-02 12:46:16.438437700
+syn_30_0,30,ar,Rouiba: طفل يبلغ حوالي 4 سنة، يرتدي محفظة زرقاء ويبدو تائها.,Rouiba,36.74055876682128,3.2814102127349054,2026-12-05 19:48:16.947202624
+syn_30_1,30,fr,"Enfant d'environ 4 ans, portant un cartable bleu, vu près de Rouiba.",Rouiba,36.73809827420308,3.275891934220119,2026-12-05 01:31:24.359525209
+syn_30_2,30,fr,J'ai croisé un enfant de 3 ans avec un cartable bleu à Rouiba.,Rouiba,36.740588133200056,3.2832223283546007,2026-12-05 00:49:45.562903807
+syn_30_3,30,ar,Rouiba: طفل يبلغ حوالي 4 سنة، يرتدي محفظة زرقاء ويبدو تائها.,Rouiba,36.73514832654493,3.283117653628503,2026-12-05 00:56:33.469940988
+syn_30_4,30,ar,طفل عمره حوالي 3 سنة يرتدي محفظة زرقاء، شوهد بالقرب من Rouiba.,Rouiba,36.735531978974706,3.2814769034445095,2026-12-05 19:59:05.689247268
+syn_31_0,31,en,"Boumerdes: a child of roughly 6, a t-shirt blue, seemed lost.",Boumerdes,36.76730285315183,3.4770240667217442,2026-12-05 13:16:51.563173600
+syn_31_1,31,fr,J'ai croisé un enfant de 5 ans avec un t-shirt bleu à Boumerdes.,Boumerdes,36.76935818754414,3.4723965419632576,2026-12-04 12:06:52.724954007
+syn_31_2,31,fr,"Enfant d'environ 5 ans, portant un t-shirt bleu, vu près de Boumerdes.",Boumerdes,36.77054557583828,3.4789630668359752,2026-12-04 19:44:25.831505809
+syn_31_3,31,ar,رأيت طفلا عمره 6 سنة يرتدي قميص زرقاء في Boumerdes.,Boumerdes,36.76834336502773,3.465277622496589,2026-12-05 08:27:32.699784020
+syn_31_4,31,ar,Boumerdes: طفل يبلغ حوالي 7 سنة، يرتدي قميص زرقاء ويبدو تائها.,Boumerdes,36.76891011734907,3.47235028487944,2026-12-04 04:48:13.826984722
+syn_32_0,32,en,I saw a child around 4 with a backpack blue in Reghaia.,Reghaia,36.744467497593995,3.3425241084647737,2026-12-07 04:46:03.452538480
+syn_32_1,32,ar,Reghaia: طفل يبلغ حوالي 3 سنة، يرتدي محفظة زرقاء ويبدو تائها.,Reghaia,36.73254103339119,3.3409766717146367,2026-12-06 15:14:03.378607604
+syn_32_2,32,en,I saw a child around 3 with a backpack blue in Reghaia.,Reghaia,36.73757527227751,3.3428924880736246,2026-12-07 22:11:12.077540087
+syn_32_3,32,en,"Child about 5 years old wearing a backpack blue, seen near Reghaia.",Reghaia,36.73635065251118,3.3363326316296127,2026-12-07 06:01:12.802869566
+syn_32_4,32,en,I saw a child around 4 with a backpack blue in Reghaia.,Reghaia,36.73891792686185,3.3449423323697136,2026-12-07 19:27:22.579945504
+syn_33_0,33,ar,طفل عمره حوالي 11 سنة يرتدي كنزة خضراء، شوهد بالقرب من Boumerdes.,Boumerdes,36.76578952096212,3.4750688393651012,2026-12-03 10:53:21.444435475
+syn_33_1,33,en,"Boumerdes: a child of roughly 11, a sweater green, seemed lost.",Boumerdes,36.766561063273485,3.4784108806521052,2026-12-04 01:54:43.816538792
+syn_33_2,33,ar,Boumerdes: طفل يبلغ حوالي 11 سنة، يرتدي كنزة خضراء ويبدو تائها.,Boumerdes,36.770295012527505,3.476762869415896,2026-12-03 12:19:30.171355687
+syn_33_3,33,ar,رأيت طفلا عمره 9 سنة يرتدي كنزة خضراء في Boumerdes.,Boumerdes,36.76836083990747,3.4796803169688086,2026-12-03 23:35:55.098889259
+syn_33_4,33,fr,"Enfant d'environ 9 ans, portant un pull vert, vu près de Boumerdes.",Boumerdes,36.762060747652356,3.482769219164745,2026-12-04 04:00:48.424361704
+syn_34_0,34,ar,طفل عمره حوالي 15 سنة يرتدي محفظة خضراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.719478807861925,3.1843595014447708,2026-12-08 17:46:18.367560008
+syn_34_1,34,fr,"Bab Ezzouar : enfant de 14 ans environ, un cartable vert, semblait perdu.",Bab Ezzouar,36.70856818663289,3.181542246990942,2026-12-08 06:57:43.838582177
+syn_34_2,34,ar,طفل عمره حوالي 13 سنة يرتدي محفظة خضراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.721750537570884,3.1838111001930094,2026-12-08 09:40:31.432610627
+syn_34_3,34,fr,J'ai croisé un enfant de 15 ans avec un cartable noir à Bab Ezzouar.,Bab Ezzouar,36.72094454526784,3.180768914616042,2026-12-08 18:41:37.499926870
+syn_34_4,34,ar,طفل عمره حوالي 13 سنة يرتدي محفظة خضراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.720895576512866,3.1857942653814857,2026-12-08 07:45:33.444014886
+syn_35_0,35,ar,طفل عمره حوالي 13 سنة يرتدي سترة خضراء، شوهد بالقرب من Bab Ezzouar.,Bab Ezzouar,36.71875004899448,3.1780329778844862,2026-12-04 22:31:40.872821635
+syn_35_1,35,fr,"Bab Ezzouar : enfant de 12 ans environ, une veste vert, semblait perdu.",Bab Ezzouar,36.72288805826596,3.183599369655949,2026-12-04 05:24:55.889638862
+syn_35_2,35,en,I saw a child around 12 with a jacket green in Bab Ezzouar.,Bab Ezzouar,36.71638525958255,3.18881620072583,2026-12-05 00:22:40.859771166
+syn_35_3,35,fr,J'ai croisé un enfant de 11 ans avec une veste vert à Bab Ezzouar.,Bab Ezzouar,36.71271214979084,3.18482009488139,2026-12-05 01:12:36.933063968
+syn_35_4,35,fr,"Enfant d'environ 12 ans, portant une veste vert, vu près de Bab Ezzouar.",Bab Ezzouar,36.71608282938579,3.176628822961114,2026-12-04 01:55:59.770690725
+syn_36_0,36,en,I saw a child around 3 with a backpack red in Reghaia.,Reghaia,36.7389750099216,3.3413950094130147,2026-12-05 03:27:59.641416920
+syn_36_1,36,ar,رأيت طفلا عمره 5 سنة يرتدي محفظة حمراء في Reghaia.,Reghaia,36.73636666734869,3.336407561360805,2026-12-05 04:58:15.795326151
+syn_36_2,36,en,"Child about 4 years old wearing a backpack red, seen near Reghaia.",Reghaia,36.738034022506895,3.3451797290116625,2026-12-04 22:29:48.200839055
+syn_36_3,36,en,"Child about 5 years old wearing a backpack red, seen near Reghaia.",Reghaia,36.7377316862818,3.3483167420119266,2026-12-05 01:12:08.491546345
+syn_36_4,36,fr,"Reghaia : enfant de 3 ans environ, un cartable rouge, semblait perdu.",Reghaia,36.74045639670845,3.3443933881882995,2026-12-04 23:12:05.470286558
+syn_37_0,37,ar,Bab Ezzouar: طفل يبلغ حوالي 9 سنة، يرتدي محفظة زرقاء ويبدو تائها.,Bab Ezzouar,36.72036088065077,3.1889495931587435,2026-12-07 16:51:00.070626016
+syn_37_1,37,en,"Child about 9 years old wearing a backpack blue, seen near Bab Ezzouar.",Bab Ezzouar,36.71740812518896,3.18331595486536,2026-12-06 15:27:33.942193155
+syn_37_2,37,fr,"Enfant d'environ 7 ans, portant un cartable bleu, vu près de Bab Ezzouar.",Bab Ezzouar,36.71880126911218,3.183012434200742,2026-12-07 03:42:26.639096376
+syn_37_3,37,fr,"Enfant d'environ 7 ans, portant un cartable bleu, vu près de Bab Ezzouar.",Bab Ezzouar,36.71591937948265,3.1900853649690704,2026-12-06 18:02:52.909975692
+syn_37_4,37,fr,"Enfant d'environ 7 ans, portant un cartable bleu, vu près de Bab Ezzouar.",Bab Ezzouar,36.715947706302174,3.1802565892952934,2026-12-06 15:20:21.187634214
+syn_38_0,38,en,"Child about 11 years old wearing a jacket blue, seen near Rouiba.",Rouiba,36.73901518500648,3.2878751800121995,2026-12-06 16:14:40.402492747
+syn_38_1,38,en,I saw a child around 11 with a jacket blue in Rouiba.,Rouiba,36.73905811152775,3.2837604176990562,2026-12-06 06:05:43.312574378
+syn_38_2,38,en,"Child about 13 years old wearing a jacket red, seen near Rouiba.",Rouiba,36.73973623132508,3.2848506302899474,2026-12-06 07:56:22.579009663
+syn_38_3,38,ar,رأيت طفلا عمره 13 سنة يرتدي سترة زرقاء في Rouiba.,Rouiba,36.739005359387015,3.2868918142887584,2026-12-07 10:25:22.521057133
+syn_38_4,38,en,"Child about 12 years old wearing a jacket black, seen near Rouiba.",Rouiba,36.73798156732094,3.274970697408908,2026-12-06 23:23:28.116344929
+syn_39_0,39,en,I saw a child around 9 with a t-shirt black in Boumerdes.,Boumerdes,36.76240318401125,3.469367478347099,2026-12-07 04:21:59.931332451
+syn_39_1,39,fr,J'ai croisé un enfant de 9 ans avec un t-shirt noir à Boumerdes.,Boumerdes,36.76395210216676,3.477594508381211,2026-12-07 04:44:42.300289765
+syn_39_2,39,ar,طفل عمره حوالي 9 سنة يرتدي قميص سوداء، شوهد بالقرب من Boumerdes.,Boumerdes,36.77041874292055,3.4737991532135926,2026-12-06 21:22:43.865735153
+syn_39_3,39,en,"Child about 10 years old wearing a t-shirt black, seen near Boumerdes.",Boumerdes,36.76846145496826,3.4794518615218983,2026-12-08 03:02:58.209452340
+syn_39_4,39,ar,Boumerdes: طفل يبلغ حوالي 10 سنة، يرتدي قميص سوداء ويبدو تائها.,Boumerdes,36.7659733835344,3.4800004872485477,2026-12-07 02:44:47.104391881
